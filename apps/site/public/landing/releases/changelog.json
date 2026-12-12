@@ -25,6 +25,12 @@
           "icon": "check"
         },
         {
+          "text": "While a bot writes or edits an artifact you see it take shape in the chat, an edit updates its card, and a save that fails says so.",
+          "area": "all",
+          "kind": "better",
+          "icon": "eye"
+        },
+        {
           "text": "Type @ to point a bot at a document or artifact from this chat, another chat, or a file on its computer.",
           "area": "all",
           "kind": "new",
